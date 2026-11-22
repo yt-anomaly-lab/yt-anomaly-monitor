@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-11-15T05:04:01.173263+00:00",
+  "generated_at_utc": "2026-11-22T05:24:11.770172+00:00",
   "generator_version": "sanitize+probe+shortfix-20260106-01",
   "watch_count": 3,
   "warnings": [],
   "channels": [
     {
       "channel_id": "UCB9cirTse_-h02qZ6ctmBzw",
-      "watch_key": "@trueman_project",
-      "title": "trueman_project",
-      "sticky_red_count": 10,
-      "red_top_count": 10,
-      "max_anomaly_ratio": 147.6596833681012
-    },
-    {
-      "channel_id": "UCB9cirTse_-h02qZ6ctmBzw",
       "watch_key": "UCB9cirTse_-h02qZ6ctmBzw",
       "title": "trueman_project",
       "sticky_red_count": 10,
       "red_top_count": 10,
-      "max_anomaly_ratio": 147.65968013976325
+      "max_anomaly_ratio": 148.01955992828314
+    },
+    {
+      "channel_id": "UCB9cirTse_-h02qZ6ctmBzw",
+      "watch_key": "@trueman_project",
+      "title": "trueman_project",
+      "sticky_red_count": 10,
+      "red_top_count": 10,
+      "max_anomaly_ratio": 147.12710975236476
     },
     {
       "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
@@ -26,7 +26,7 @@
       "title": "家入ポポ / Popo Channel【ななしいんく】",
       "sticky_red_count": 73,
       "red_top_count": 68,
-      "max_anomaly_ratio": 108.0647825344421
+      "max_anomaly_ratio": 109.70779051407975
     }
   ]
 }

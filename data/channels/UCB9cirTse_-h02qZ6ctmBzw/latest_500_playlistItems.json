@@ -2,6 +2,24 @@
   "items": [
     {
       "kind": "youtube#playlistItem",
+      "etag": "cJ7eHPpz2Y4QHNpirHTZRo5PAIE",
+      "id": "VVVCOWNpclRzZV8taDAycVo2Y3RtQnp3LjNEVThvSnNXeFJn",
+      "contentDetails": {
+        "videoId": "3DU8oJsWxRg",
+        "videoPublishedAt": "2026-11-19T10:00:02Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "ZfrkhIgDN230QdvG_wziqVropGU",
+      "id": "VVVCOWNpclRzZV8taDAycVo2Y3RtQnp3LncyWDVIb0NQOVNF",
+      "contentDetails": {
+        "videoId": "w2X5HoCP9SE",
+        "videoPublishedAt": "2026-11-19T09:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
       "etag": "tfsa_hYV0dp8_qmN-LHNpTbRgzE",
       "id": "VVVCOWNpclRzZV8taDAycVo2Y3RtQnp3LkRfUldWVTcwb1pj",
       "contentDetails": {
