@@ -1,14 +1,14 @@
 {
   "generator_version": "sanitize+probe+shortfix-20260106-01",
-  "run_at_utc": "2026-12-06T06:03:07.462966+00:00",
+  "run_at_utc": "2026-12-13T11:55:22.994450+00:00",
   "baseline": {
     "nat_quantile": 0.6,
-    "a_days": 10.096174589992891,
-    "b_days": -0.005033521683453287,
+    "a_days": 10.109806109434444,
+    "b_days": -0.005054234254428322,
     "NAT_UPPER_RATIO": 3.0,
     "NAT_BIG_RATIO": 10.0,
-    "b0": 1.3391790836291244,
-    "b1": 1.1495609627000378,
+    "b0": 1.1654030506358253,
+    "b1": 1.182421640345054,
     "LIKES_SUSPECT_RATIO": 3.0,
     "LIKES_BIG_RATIO": 10.0,
     "fit_mask": {
